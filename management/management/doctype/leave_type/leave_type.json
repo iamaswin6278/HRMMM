@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "autoname": "field:leave_name",
+ "creation": "2026-06-11 14:41:25.960379",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "leave_name",
+  "allowed_days"
+ ],
+ "fields": [
+  {
+   "fieldname": "leave_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Leave Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "allowed_days",
+   "fieldtype": "Int",
+   "label": "Allowed Days Per Year",
+   "reqd": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-06-16 18:35:13.306974",
+ "modified_by": "Administrator",
+ "module": "Management",
+ "name": "Leave Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

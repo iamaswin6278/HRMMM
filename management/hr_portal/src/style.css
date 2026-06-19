@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-bg: #f8fafc;
+  --app-bg-deep: #eef2ff;
+  --app-surface: rgba(255, 255, 255, 0.82);
+  --app-surface-solid: #ffffff;
+  --app-border: rgba(226, 232, 240, 0.9);
+  --app-text: #0f172a;
+  --app-text-muted: #64748b;
+  --app-ring: rgba(124, 58, 237, 0.22);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--app-text);
+  background: var(--app-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme='dark'] {
+  --app-bg: #020617;
+  --app-bg-deep: #0f172a;
+  --app-surface: rgba(15, 23, 42, 0.82);
+  --app-surface-solid: #0f172a;
+  --app-border: rgba(51, 65, 85, 0.9);
+  --app-text: #e2e8f0;
+  --app-text-muted: #94a3b8;
+  --app-ring: rgba(96, 165, 250, 0.2);
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(124, 58, 237, 0.08), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.08), transparent 24%),
+    var(--app-bg);
+  color: var(--app-text);
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+[data-theme='dark'] .bg-white,
+[data-theme='dark'] .bg-white\/80,
+[data-theme='dark'] .bg-white\/90 {
+  background-color: var(--app-surface-solid) !important;
+}
+
+[data-theme='dark'] .bg-slate-50 {
+  background-color: rgba(15, 23, 42, 0.92) !important;
+}
+
+[data-theme='dark'] .bg-slate-100 {
+  background-color: rgba(30, 41, 59, 0.95) !important;
+}
+
+[data-theme='dark'] .bg-slate-900\/40 {
+  background-color: rgba(2, 6, 23, 0.7) !important;
+}
+
+[data-theme='dark'] .border-slate-100,
+[data-theme='dark'] .border-slate-200 {
+  border-color: var(--app-border) !important;
+}
+
+[data-theme='dark'] .text-slate-900,
+[data-theme='dark'] .text-slate-800,
+[data-theme='dark'] .text-slate-700 {
+  color: #f8fafc !important;
+}
+
+[data-theme='dark'] .text-slate-600,
+[data-theme='dark'] .text-slate-500 {
+  color: var(--app-text-muted) !important;
+}
+
+[data-theme='dark'] .text-slate-400 {
+  color: #64748b !important;
+}
+
+[data-theme='dark'] .hover\:bg-slate-50:hover {
+  background-color: rgba(30, 41, 59, 0.8) !important;
+}
+
+[data-theme='dark'] .focus\:ring-violet-300:focus,
+[data-theme='dark'] .focus\:ring-emerald-300:focus,
+[data-theme='dark'] .focus\:ring-blue-300:focus {
+  box-shadow: 0 0 0 3px var(--app-ring) !important;
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Salary Slip",
+ "module": "Management",
+ "doctype": "DocType",
+ "autoname": "SLIP-.####",
+ "custom": 0,
+ "fields": [
+  {"fieldname": "employee", "fieldtype": "Link", "label": "Employee", "options": "Employee", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "employee_name", "fieldtype": "Data", "label": "Employee Name", "fetch_from": "employee.employee_name", "read_only": 1},
+  {"fieldname": "payroll_entry", "fieldtype": "Link", "label": "Payroll Entry", "options": "Payroll Entry"},
+  {"fieldname": "month", "fieldtype": "Select", "label": "Month", "options": "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember"},
+  {"fieldname": "year", "fieldtype": "Int", "label": "Year"},
+  {"fieldname": "earnings_section", "fieldtype": "Section Break", "label": "Earnings"},
+  {"fieldname": "basic_salary", "fieldtype": "Currency", "label": "Basic Salary"},
+  {"fieldname": "hra", "fieldtype": "Currency", "label": "HRA"},
+  {"fieldname": "da", "fieldtype": "Currency", "label": "DA"},
+  {"fieldname": "gross_salary", "fieldtype": "Currency", "label": "Gross Salary", "bold": 1},
+  {"fieldname": "deductions_section", "fieldtype": "Section Break", "label": "Deductions"},
+  {"fieldname": "pf", "fieldtype": "Currency", "label": "PF"},
+  {"fieldname": "tax", "fieldtype": "Currency", "label": "Tax"},
+  {"fieldname": "deduction", "fieldtype": "Currency", "label": "Total Deduction"},
+  {"fieldname": "net_section", "fieldtype": "Section Break", "label": "Net Pay"},
+  {"fieldname": "net_salary", "fieldtype": "Currency", "label": "Net Salary", "bold": 1, "in_list_view": 1}
+ ],
+ "permissions": [{"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1}]
+}

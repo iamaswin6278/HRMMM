@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "autoname": "SS-.####",
+ "creation": "2026-06-11 14:41:26.088889",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_guug",
+  "employee",
+  "employee_name",
+  "basic_salary",
+  "hra_percent",
+  "da_percent",
+  "pf_percent",
+  "tax_percent"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee.basic_salary",
+   "fieldname": "basic_salary",
+   "fieldtype": "Currency",
+   "label": "Basic Salary",
+   "reqd": 1
+  },
+  {
+   "default": "20",
+   "fieldname": "hra_percent",
+   "fieldtype": "Percent",
+   "label": "HRA (%)"
+  },
+  {
+   "default": "10",
+   "fieldname": "da_percent",
+   "fieldtype": "Percent",
+   "label": "DA (%)"
+  },
+  {
+   "default": "12",
+   "fieldname": "pf_percent",
+   "fieldtype": "Percent",
+   "label": "PF (%)"
+  },
+  {
+   "default": "5",
+   "fieldname": "tax_percent",
+   "fieldtype": "Percent",
+   "label": "Tax (%)"
+  },
+  {
+   "fieldname": "section_break_guug",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "links": [],
+ "modified": "2026-06-16 16:59:55.190155",
+ "modified_by": "Administrator",
+ "module": "Management",
+ "name": "Salary Structure",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

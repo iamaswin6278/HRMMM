@@ -1,0 +1,19 @@
+	{
+ "name": "Leave Application",
+ "module": "Management",
+ "doctype": "DocType",
+ "autoname": "LA-.####",
+ "is_submittable": 1,
+ "custom": 0,
+ "fields": [
+  {"fieldname": "employee", "fieldtype": "Link", "label": "Employee", "options": "Employee", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "employee_name", "fieldtype": "Data", "label": "Employee Name", "fetch_from": "employee.employee_name", "read_only": 1},
+  {"fieldname": "leave_type", "fieldtype": "Link", "label": "Leave Type", "options": "Leave Type", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "from_date", "fieldtype": "Date", "label": "From Date", "reqd": 1},
+  {"fieldname": "to_date", "fieldtype": "Date", "label": "To Date", "reqd": 1},
+  {"fieldname": "total_days", "fieldtype": "Int", "label": "Total Days", "read_only": 1},
+  {"fieldname": "reason", "fieldtype": "Small Text", "label": "Reason"},
+  {"fieldname": "status", "fieldtype": "Select", "label": "Status", "options": "Draft\nPending\nApproved\nRejected", "default": "Draft", "in_list_view": 1}
+ ],
+ "permissions": [{"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1, "submit": 1, "cancel": 1}]
+}

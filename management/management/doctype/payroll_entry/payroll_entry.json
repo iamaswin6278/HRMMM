@@ -1,0 +1,18 @@
+{
+ "name": "Payroll Entry",
+ "module": "Management",
+ "doctype": "DocType",
+ "autoname": "PAY-.####",
+ "is_submittable": 1,
+ "custom": 0,
+ "fields": [
+  {"fieldname": "employee", "fieldtype": "Link", "label": "Employee", "options": "Employee", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "employee_name", "fieldtype": "Data", "label": "Employee Name", "fetch_from": "employee.employee_name", "read_only": 1},
+  {"fieldname": "month", "fieldtype": "Select", "label": "Month", "options": "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember", "reqd": 1, "in_list_view": 1},
+  {"fieldname": "year", "fieldtype": "Int", "label": "Year", "reqd": 1},
+  {"fieldname": "working_days", "fieldtype": "Int", "label": "Working Days", "reqd": 1},
+  {"fieldname": "present_days", "fieldtype": "Int", "label": "Present Days", "reqd": 1},
+  {"fieldname": "leave_days", "fieldtype": "Int", "label": "Leave Days", "read_only": 1}
+ ],
+ "permissions": [{"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1, "submit": 1, "cancel": 1}]
+}
